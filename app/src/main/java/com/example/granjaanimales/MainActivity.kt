@@ -162,7 +162,7 @@ fun PantallaGranja() {
                             color = MaterialTheme.colorScheme.error
                         )
                     }
-
+                    //boton
                     Button(
                         onClick = {
                             val nombreLimpio = nombre.trim()
